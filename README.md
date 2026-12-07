@@ -1,5 +1,4 @@
-# desafio2-ciencia-de-dados
-# Desafio 02 — Análise de Pedidos de Delivery
+# Desafio 02 - Análise de Pedidos de Delivery
 
 **Integrante:** Natã Sampaio Silva
 *(Trabalho realizado individualmente)*
